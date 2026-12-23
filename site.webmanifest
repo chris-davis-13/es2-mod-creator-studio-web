@@ -1,0 +1,14 @@
+{
+  "name": "ES2 Mod-Creator Studio",
+  "short_name": "ES2 Mod Studio",
+  "description": "A browser and desktop Studio with structured Descriptor, Technology, Ship/Module, and Faction authoring, validation, preservation, discovery, and release tools for Endless Space 2 mods.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#07131f",
+  "icons": [
+    { "src": "branding/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "branding/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

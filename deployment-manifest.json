@@ -1,0 +1,123 @@
+{
+  "manifestVersion": 1,
+  "version": "2.1.0-beta.1",
+  "channel": "public-beta",
+  "candidateId": "v2.1.0-beta.1",
+  "files": [
+    {
+      "path": "_headers",
+      "size": 530,
+      "sha256": "ed71c8763148eb0034ff9bc8550415516f7da2bccdf440eb7615229fda47d033"
+    },
+    {
+      "path": "404.html",
+      "size": 1538,
+      "sha256": "0a4573434cf46429edea2ff3f4bf95f7adc03087b1beb124f14f9d5e31aee149"
+    },
+    {
+      "path": "assets/es2-mod-creator-studio-official-CyN_SJRI.png",
+      "size": 2507376,
+      "sha256": "fee5cd01700b9fa5b1e5e7ce7722279c2d6f221621897f9f6c4431c47ad76eb7"
+    },
+    {
+      "path": "assets/index-Cs5ojf8z.css",
+      "size": 57897,
+      "sha256": "537119208e571323f089b9af23c160fa1a16041134333328102945c0b596d410"
+    },
+    {
+      "path": "assets/index-tfRxO1jl.js",
+      "size": 911422,
+      "sha256": "25fe9f7096f5c27bf47a6a27406e3cf72ce0e3f7b1b41c3a65a747253f110403"
+    },
+    {
+      "path": "beta-release.json",
+      "size": 240,
+      "sha256": "f7c47f33799de97057115ede655e4619cf6ad165d8938f9f4999546a8ac3bff2"
+    },
+    {
+      "path": "branding/es2-mod-creator-studio-official.png",
+      "size": 2507376,
+      "sha256": "fee5cd01700b9fa5b1e5e7ce7722279c2d6f221621897f9f6c4431c47ad76eb7"
+    },
+    {
+      "path": "branding/icon-1024.png",
+      "size": 1456423,
+      "sha256": "a9c2307e706c1f678c964c88960626ccfb90236c9ba45aee34ce1797ee4793d9"
+    },
+    {
+      "path": "branding/icon-128.png",
+      "size": 34637,
+      "sha256": "ff8608a163242b675310ed930332730f338907ca9187f074c5c1b9cf0b91386a"
+    },
+    {
+      "path": "branding/icon-16.png",
+      "size": 897,
+      "sha256": "be607b94abaaa3971f9a5bcf8fbf18f50293e735d8525710787be66f33bc8507"
+    },
+    {
+      "path": "branding/icon-180.png",
+      "size": 62744,
+      "sha256": "b9eabd1c6d1ed62487e1427e2c57b336def76a1f08544169e886c119cbba6ad3"
+    },
+    {
+      "path": "branding/icon-192.png",
+      "size": 70265,
+      "sha256": "d17ed82fbd75a4e51fe5cfa45696e835c02449826c8cc6e21a63541404a055c9"
+    },
+    {
+      "path": "branding/icon-256.png",
+      "size": 118962,
+      "sha256": "975506deeb260b0c443275a8830d7055f3356dd9e480ed9347f1f1931c70e60c"
+    },
+    {
+      "path": "branding/icon-32.png",
+      "size": 3047,
+      "sha256": "11861f82b3b78d69d9244aea93aa993621018f9909c2d60f5adf4cdf884e43c6"
+    },
+    {
+      "path": "branding/icon-48.png",
+      "size": 6186,
+      "sha256": "e69e6c0f08e377c0d7c89aac0a2d7cacf73d404a88e0fa66c011eb1552eebd58"
+    },
+    {
+      "path": "branding/icon-512.png",
+      "size": 423612,
+      "sha256": "11f56410733cac7b4e562745bf68fe92fdd847304a37c941d5b85b83b04d3ef2"
+    },
+    {
+      "path": "branding/icon-64.png",
+      "size": 10273,
+      "sha256": "a94c504b987d01a8fd980eca12abab03c45a1ed36d0ce8846eb912251c97875a"
+    },
+    {
+      "path": "favicon.ico",
+      "size": 177436,
+      "sha256": "59781ca4292714c5cb812ce91ce977a61ddaa69318349c12afbadbab66a997b8"
+    },
+    {
+      "path": "health.json",
+      "size": 112,
+      "sha256": "259cc65ded6d10921ba19016f532f169ca99942ee4277ef9a675e6b7ac4f7bcc"
+    },
+    {
+      "path": "index.html",
+      "size": 1538,
+      "sha256": "0a4573434cf46429edea2ff3f4bf95f7adc03087b1beb124f14f9d5e31aee149"
+    },
+    {
+      "path": "robots.txt",
+      "size": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "security-headers.json",
+      "size": 560,
+      "sha256": "c28e6cb8e233c9c3f6b95b438ee739938a895f5685b8000e20ad0c95e8ee5bc7"
+    },
+    {
+      "path": "site.webmanifest",
+      "size": 620,
+      "sha256": "a8334d92fae7cd920e332c5576c4c755cb7f45012c61e2a74cc471c5ef7fc3b8"
+    }
+  ]
+}
