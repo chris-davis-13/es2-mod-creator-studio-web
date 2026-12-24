@@ -1,8 +1,8 @@
 {
   "manifestVersion": 1,
-  "version": "2.3.0-beta.1",
+  "version": "3.0.0-beta.2",
   "channel": "public-beta",
-  "candidateId": "v2.3.0-beta.1",
+  "candidateId": "v3.0.0-beta.2",
   "files": [
     {
       "path": "_headers",
@@ -12,7 +12,7 @@
     {
       "path": "404.html",
       "size": 1538,
-      "sha256": "d8c30e5ff099dad7b58f2255f36c5afa697b4bfbbe6b83c632e1853e71a7df46"
+      "sha256": "021bc630d3f158349fc42082165b5d9a6c8ba5dd8e5d4c72577e63e2753b6e8a"
     },
     {
       "path": "assets/es2-mod-creator-studio-official-CyN_SJRI.png",
@@ -20,19 +20,19 @@
       "sha256": "fee5cd01700b9fa5b1e5e7ce7722279c2d6f221621897f9f6c4431c47ad76eb7"
     },
     {
-      "path": "assets/index-D7FHK8mT.js",
-      "size": 1031524,
-      "sha256": "35588a5615c49b7b3d514a215e26179e8f55842114c0fc73042afa64091ddec4"
+      "path": "assets/index-BPq91gtE.js",
+      "size": 1084424,
+      "sha256": "9457531c175e1ed307852be1515228cab3ca1f41ee6fe393afa2c4237bdf3e9b"
     },
     {
-      "path": "assets/index-DUXPUxhi.css",
-      "size": 60187,
-      "sha256": "98e93aeb06a39a3f898d079529fa6513eed85b7fab7854f998f84026a26e27f7"
+      "path": "assets/index-DQM4sn40.css",
+      "size": 62650,
+      "sha256": "761dbddf8042d99096b63c5b6469f6e0ad7f82c63b38cef6614776caecfb160f"
     },
     {
       "path": "beta-release.json",
       "size": 240,
-      "sha256": "b5ed1710528b137db2e878f7c28cff5b83bfa12aff40e421118a3defce712205"
+      "sha256": "e00c798b2c4c9da4571e7cbb4673404034634e468e2a87fb68ccb2b0e4d137fc"
     },
     {
       "path": "branding/es2-mod-creator-studio-official.png",
@@ -97,12 +97,12 @@
     {
       "path": "health.json",
       "size": 112,
-      "sha256": "8a0c0a6c2be962c5fafa3e70f5215dae7ff6f80d119ffa4950863774f9776050"
+      "sha256": "91d92b2041c2b8a8d8dc4d28302a432be58d9df7591784fba74bdeedfb6181ee"
     },
     {
       "path": "index.html",
       "size": 1538,
-      "sha256": "d8c30e5ff099dad7b58f2255f36c5afa697b4bfbbe6b83c632e1853e71a7df46"
+      "sha256": "021bc630d3f158349fc42082165b5d9a6c8ba5dd8e5d4c72577e63e2753b6e8a"
     },
     {
       "path": "robots.txt",
