@@ -1,18 +1,33 @@
 {
   "manifestVersion": 1,
-  "version": "3.0.1-beta.1",
+  "version": "3.1.6-beta.1",
   "channel": "public-beta",
-  "candidateId": "v3.0.1-beta.1",
+  "candidateId": "v3.1.6-beta.1",
   "files": [
     {
       "path": "_headers",
-      "size": 530,
-      "sha256": "ed71c8763148eb0034ff9bc8550415516f7da2bccdf440eb7615229fda47d033"
+      "size": 549,
+      "sha256": "57a968ab641c5f5f15aef4210d1a0f26f4172d37a3b819b662accfc749a0f062"
     },
     {
       "path": "404.html",
-      "size": 1538,
-      "sha256": "f0f71aec610dacc8e9414d1135dcf126f6acba6b81dba37d8c97fc1a91053672"
+      "size": 1557,
+      "sha256": "21f8848d36ea8ea6ae336a5c615c184eef4e1f007209ca9dce7d2e3dbb0cabdc"
+    },
+    {
+      "path": "assets/__vite-browser-external-D78vQzbt.js",
+      "size": 92,
+      "sha256": "1ed4255991d903434b8d8d081ad2833ea46046377a472b09e6bd9598295a3fcd"
+    },
+    {
+      "path": "assets/crunchCodec-BvSsZGpc.js",
+      "size": 17139,
+      "sha256": "746ae8703a758045e8003eeabe99d72db7b991c38dffd0c57f4ce746776e4097"
+    },
+    {
+      "path": "assets/crunchWorker-BN4cL88x.js",
+      "size": 18761,
+      "sha256": "3d87b6e2144b4d27bcc24b8f64ee3970af5ee5fb8b32464a0a51176d80c02701"
     },
     {
       "path": "assets/es2-mod-creator-studio-official-CyN_SJRI.png",
@@ -20,19 +35,24 @@
       "sha256": "fee5cd01700b9fa5b1e5e7ce7722279c2d6f221621897f9f6c4431c47ad76eb7"
     },
     {
-      "path": "assets/index-KF9bYjqR.js",
-      "size": 1098393,
-      "sha256": "47fc61ba8ec16cb9abe5a0de522cf3107759f2562eeb12f8a8c493e14190530d"
+      "path": "assets/index-BN28CFAQ.js",
+      "size": 1253579,
+      "sha256": "18e2ebded82f2fc854bca9e9e6dc8cdaf7a50942cf50a354e7fd7703e4044350"
     },
     {
-      "path": "assets/index-PldhSuvU.css",
-      "size": 64587,
-      "sha256": "4b07cd1f97f35c17c08a591f59137976cef2d989622fae63399187a66f9f1080"
+      "path": "assets/index-D7CrnN_x.css",
+      "size": 71339,
+      "sha256": "181ab44cc97c44dde3b2b76f3efa3552beddb96cb6c50e9a006eeaffd8bb2822"
+    },
+    {
+      "path": "assets/texture2ddecoder-C1v9ij0Z.wasm",
+      "size": 146812,
+      "sha256": "2930588947dbe5d98fd6d6683ed4f9a1180da04b191e64cbd82c58e6b98d1364"
     },
     {
       "path": "beta-release.json",
       "size": 240,
-      "sha256": "18f21a47fdc7a6080eb46439485edfca204964aaed0024663c61b3c9b2d47796"
+      "sha256": "ed5e026243d2d252d5a2afb84328563b465835e13829ca04cc09004fff0f10d9"
     },
     {
       "path": "branding/es2-mod-creator-studio-official.png",
@@ -97,12 +117,12 @@
     {
       "path": "health.json",
       "size": 112,
-      "sha256": "ec080e90ce13b900b44a3c5b410af24ccc86a6b7a22079bce9f1e00c5413d482"
+      "sha256": "8f2599e75843a295aa1e58095995b1d60ddd9ed3df3acee516b912f16a88532a"
     },
     {
       "path": "index.html",
-      "size": 1538,
-      "sha256": "f0f71aec610dacc8e9414d1135dcf126f6acba6b81dba37d8c97fc1a91053672"
+      "size": 1557,
+      "sha256": "21f8848d36ea8ea6ae336a5c615c184eef4e1f007209ca9dce7d2e3dbb0cabdc"
     },
     {
       "path": "robots.txt",
@@ -111,13 +131,18 @@
     },
     {
       "path": "security-headers.json",
-      "size": 560,
-      "sha256": "c28e6cb8e233c9c3f6b95b438ee739938a895f5685b8000e20ad0c95e8ee5bc7"
+      "size": 579,
+      "sha256": "4c494a331d9734d5a292bf8448a3827d76781e3203c78c099a383e14118eb7ec"
     },
     {
       "path": "site.webmanifest",
       "size": 620,
       "sha256": "a8334d92fae7cd920e332c5576c4c755cb7f45012c61e2a74cc471c5ef7fc3b8"
+    },
+    {
+      "path": "third-party/texture2ddecoder-wasm-LICENSE.txt",
+      "size": 1539,
+      "sha256": "49e3169a509b9a5311fe50957a334e9e1975164f27da6004358c22e91e10747c"
     }
   ]
 }
