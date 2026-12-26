@@ -1,8 +1,8 @@
 {
   "manifestVersion": 1,
-  "version": "3.1.6-beta.1",
+  "version": "3.1.7-beta.1",
   "channel": "public-beta",
-  "candidateId": "v3.1.6-beta.1",
+  "candidateId": "v3.1.7-beta.1",
   "files": [
     {
       "path": "_headers",
@@ -12,17 +12,17 @@
     {
       "path": "404.html",
       "size": 1557,
-      "sha256": "21f8848d36ea8ea6ae336a5c615c184eef4e1f007209ca9dce7d2e3dbb0cabdc"
+      "sha256": "9e62bc7847dbb29e98aa74460251dd227e42803cac7a633366a51367fe390311"
     },
     {
-      "path": "assets/__vite-browser-external-D78vQzbt.js",
+      "path": "assets/__vite-browser-external-zD9lXgq9.js",
       "size": 92,
-      "sha256": "1ed4255991d903434b8d8d081ad2833ea46046377a472b09e6bd9598295a3fcd"
+      "sha256": "cbf222b86c06413a909cc2f7c16d2e4577b40c8a75ab58b4f2b4168fc21508f1"
     },
     {
-      "path": "assets/crunchCodec-BvSsZGpc.js",
+      "path": "assets/crunchCodec-CCxsXUiz.js",
       "size": 17139,
-      "sha256": "746ae8703a758045e8003eeabe99d72db7b991c38dffd0c57f4ce746776e4097"
+      "sha256": "4acf21ae82443d3afebb35a43802986b85388015cf56542bace48afe947addab"
     },
     {
       "path": "assets/crunchWorker-BN4cL88x.js",
@@ -35,9 +35,9 @@
       "sha256": "fee5cd01700b9fa5b1e5e7ce7722279c2d6f221621897f9f6c4431c47ad76eb7"
     },
     {
-      "path": "assets/index-BN28CFAQ.js",
+      "path": "assets/index-B9VdBXnU.js",
       "size": 1253579,
-      "sha256": "18e2ebded82f2fc854bca9e9e6dc8cdaf7a50942cf50a354e7fd7703e4044350"
+      "sha256": "1df86ded079bfec0566a91a0a5254de02a339bb2706bbacf5941d6dcf5631375"
     },
     {
       "path": "assets/index-D7CrnN_x.css",
@@ -52,7 +52,7 @@
     {
       "path": "beta-release.json",
       "size": 240,
-      "sha256": "ed5e026243d2d252d5a2afb84328563b465835e13829ca04cc09004fff0f10d9"
+      "sha256": "4e5014bff41f34e031686eace73159f36a2c6306af9c7488d2a12851a87b0387"
     },
     {
       "path": "branding/es2-mod-creator-studio-official.png",
@@ -117,12 +117,12 @@
     {
       "path": "health.json",
       "size": 112,
-      "sha256": "8f2599e75843a295aa1e58095995b1d60ddd9ed3df3acee516b912f16a88532a"
+      "sha256": "891e25a51f20f92cdd89e1c5848dcf93fdb2a6fc3790f0a5427cb8a45ba60f1b"
     },
     {
       "path": "index.html",
       "size": 1557,
-      "sha256": "21f8848d36ea8ea6ae336a5c615c184eef4e1f007209ca9dce7d2e3dbb0cabdc"
+      "sha256": "9e62bc7847dbb29e98aa74460251dd227e42803cac7a633366a51367fe390311"
     },
     {
       "path": "robots.txt",
@@ -137,7 +137,7 @@
     {
       "path": "site.webmanifest",
       "size": 620,
-      "sha256": "a8334d92fae7cd920e332c5576c4c755cb7f45012c61e2a74cc471c5ef7fc3b8"
+      "sha256": "037ffb6a76648199a659c88c5ae28c14ff31be0ebc25647ff82fc46d992d5ff0"
     },
     {
       "path": "third-party/texture2ddecoder-wasm-LICENSE.txt",

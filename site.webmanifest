@@ -1,5 +1,5 @@
 {
-  "name": "ES2 Mod-Creator Studio",
+  "name": "ES2 Mod Creator Studio",
   "short_name": "ES2 Mod Studio",
   "description": "A browser and desktop Studio with structured Descriptor, Technology, Ship/Module, and Faction authoring, validation, preservation, discovery, and release tools for Endless Space 2 mods.",
   "start_url": "./",
